@@ -5,8 +5,8 @@
     "modVersion":
     {
         "major":1,
-        "minor":1,
-        "patch":1
+        "minor":2,
+        "patch":0
     },
     "directDownloadURL": "https://github.com/persocom01/Valkyrian_anime/releases/latest/download/Valkyrian_anime.zip",
     "changelogURL": "https://raw.githubusercontent.com/persocom01/Valkyrian_anime/refs/heads/master/Changelog"
