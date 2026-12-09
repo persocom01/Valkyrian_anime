@@ -1,5 +1,6 @@
 2026/12/9 1.2.0b
 Added new player_female key to the player.faction file for 0.98.5 compatibility
+Changed game version to 0.98.5 to reflect this
 
 2026/12/8 1.2.0
 Removed old Valk_F_6 and replaced with new image
