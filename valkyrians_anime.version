@@ -6,7 +6,7 @@
     {
         "major":1,
         "minor":2,
-        "patch":0a
+        "patch":0b
     },
     "directDownloadURL": "https://github.com/persocom01/Valkyrian_anime/releases/latest/download/Valkyrian_anime.zip",
     "changelogURL": "https://raw.githubusercontent.com/persocom01/Valkyrian_anime/refs/heads/master/Changelog"
